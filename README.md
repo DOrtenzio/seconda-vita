@@ -7,7 +7,9 @@ Seconda Vita is an Android app for collecting recipes, planning weekly meals, an
 It started with a column published on [moneoo.top](https://moneoo.top) and eventually became an actual application. Not another Figma prototype waiting for someone to discover that buttons need to do things.
 
 The idea is simple: build something useful, make it work, and don't spend six months discussing the philosophical implications of a rounded card.
-
+<p align="center">
+  <img width="500" height="500" alt="Blue Handdrawn Vintage Aesthetic Creative Studio Logo" src="https://github.com/user-attachments/assets/06ed59f6-2d9f-489b-810a-629fda91dc68" />
+</p>
 ---
 
 ## English
@@ -30,6 +32,10 @@ The idea is simple: build something useful, make it work, and don't spend six mo
 - Ask the built-in assistant for recipe and shopping-list suggestions, locally or through a compatible chat-completions API.
 
 ### About the graphics
+
+<p align="center">
+  <img width="432" height="576" alt="image" src="https://github.com/user-attachments/assets/b0ad0125-fcad-43a0-9d48-34ced9cc8823" />
+</p>
 
 Yes, the graphics are AI-generated.
 
@@ -173,6 +179,10 @@ If you make something better, fantastic. If you make something worse, well, at l
 - Chiedi all'assistente integrato suggerimenti su ricette e lista della spesa, in locale o tramite un'API chat-completions compatibile.
 
 ### Due parole sulla grafica
+
+<p align="center">
+  <img width="432" height="576" alt="image" src="https://github.com/user-attachments/assets/b0ad0125-fcad-43a0-9d48-34ced9cc8823" />
+</p>
 
 Sì, la grafica è fatta con l'intelligenza artificiale.
 
