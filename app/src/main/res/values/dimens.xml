@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="r_sm">12dp</dimen>
+    <dimen name="r_md">16dp</dimen>
+    <dimen name="r_lg">22dp</dimen>
+    <dimen name="r_xl">28dp</dimen>
+
+    <dimen name="pill_height">52dp</dimen>
+    <dimen name="pill_inset">12dp</dimen>
+    <dimen name="pill_top">56dp</dimen>
+    <dimen name="pill_bottom">24dp</dimen>
+
+    <dimen name="scroll_pad_top">116dp</dimen>
+    <dimen name="scroll_pad_bottom">110dp</dimen>
+
+    <dimen name="grid_gap">12dp</dimen>
+    <dimen name="grid_side">16dp</dimen>
+    <dimen name="menu_option_height">56dp</dimen>
+    <dimen name="menu_option_padding">16dp</dimen>
+    <dimen name="menu_option_gap">8dp</dimen>
+    <dimen name="dialog_field_padding_horizontal">14dp</dimen>
+    <dimen name="dialog_field_padding_vertical">10dp</dimen>
+</resources>

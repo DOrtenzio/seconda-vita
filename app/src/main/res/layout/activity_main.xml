@@ -1,0 +1,220 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/bg_paper">
+
+    <androidx.core.widget.NestedScrollView
+        android:id="@+id/screenScroll"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:clipToPadding="false"
+        android:paddingStart="@dimen/grid_side"
+        android:paddingEnd="@dimen/grid_side"
+        android:paddingTop="@dimen/scroll_pad_top"
+        android:paddingBottom="@dimen/scroll_pad_bottom"
+        app:layout_constraintWidth_max="720dp"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="center_vertical">
+
+                <ImageView
+                    android:layout_width="42dp"
+                    android:layout_height="42dp"
+                    android:background="@drawable/selector_brand_mark"
+                    android:padding="9dp"
+                    android:src="@drawable/ic_brand"
+                    android:contentDescription="@string/cd_brand_logo" />
+
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="12dp"
+                    android:layout_weight="1"
+                    android:orientation="vertical">
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="@string/home_brand"
+                        android:textColor="@color/ink_2"
+                        android:textSize="9sp"
+                        android:textStyle="bold"
+                        android:letterSpacing="0.14" />
+
+                    <TextView
+                        android:id="@+id/homeTitle"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="2dp"
+                        android:text="@string/home_title"
+                        android:textColor="@color/ink"
+                        android:textSize="22sp"
+                        android:textStyle="bold"
+                        android:fontFamily="serif"
+                        android:letterSpacing="-0.02" />
+                </LinearLayout>
+
+                <TextView
+                    android:id="@+id/dateLabel"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:gravity="end|center_vertical"
+                    android:textColor="@color/ink_2"
+                    android:textSize="11sp"
+                    android:fontFamily="monospace"
+                    android:letterSpacing="0.06" />
+            </LinearLayout>
+
+            <TextView
+              android:id="@+id/sectionLabel"
+              android:layout_width="wrap_content"
+              android:layout_height="wrap_content"
+              android:layout_marginTop="26dp"
+              android:text="@string/home_section_recent"
+              android:textColor="@color/ink_2"
+              android:textSize="11sp"
+              android:textStyle="bold"
+              android:letterSpacing="0.06" />
+
+            <androidx.recyclerview.widget.RecyclerView
+                android:id="@+id/recipeGrid"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="12dp"
+                android:overScrollMode="never"
+                android:clipToPadding="false"
+                android:layoutAnimation="@anim/recipe_grid_enter" />
+
+        </LinearLayout>
+    </androidx.core.widget.NestedScrollView>
+
+    <LinearLayout
+        android:id="@+id/topPill"
+        android:layout_width="0dp"
+        android:layout_height="@dimen/pill_height"
+        android:layout_marginStart="@dimen/pill_inset"
+        android:layout_marginEnd="@dimen/pill_inset"
+        android:layout_marginTop="@dimen/pill_top"
+        android:background="@drawable/bg_pill"
+        android:elevation="4dp"
+        android:gravity="center_vertical"
+        android:orientation="horizontal"
+        android:paddingStart="10dp"
+        android:paddingEnd="6dp"
+        app:layout_constraintWidth_max="720dp"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent">
+
+        <ImageView
+            android:layout_width="18dp"
+            android:layout_height="18dp"
+            android:src="@drawable/ic_search"
+            android:contentDescription="@string/cd_search"
+            app:tint="@color/ink" />
+
+        <EditText
+            android:id="@+id/searchInput"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:layout_marginStart="8dp"
+            android:background="@null"
+            android:hint="@string/search_hint"
+            android:textColor="@color/ink"
+            android:textColorHint="@color/ink_3"
+            android:textSize="15sp"
+            android:inputType="text"
+            android:imeOptions="actionSearch"
+            android:maxLines="1" />
+
+        <ImageButton
+            android:id="@+id/micButton"
+            android:layout_width="36dp"
+            android:layout_height="36dp"
+            android:background="@drawable/selector_brand_mark"
+            android:stateListAnimator="@null"
+            android:src="@drawable/ic_mic"
+            android:contentDescription="@string/cd_mic"
+            app:tint="@color/surface" />
+
+        <ImageButton
+            android:id="@+id/networkButton"
+            android:layout_width="36dp"
+            android:layout_height="36dp"
+            android:background="@drawable/selector_brand_mark"
+            android:stateListAnimator="@null"
+            android:src="@drawable/ic_network"
+            android:contentDescription="@string/network_access"
+            app:tint="@color/surface" />
+
+        <ImageButton
+            android:id="@+id/plusButton"
+            android:layout_width="36dp"
+            android:layout_height="36dp"
+            android:background="@drawable/bg_brand_mark"
+            android:stateListAnimator="@null"
+            android:src="@drawable/ic_plus"
+            android:contentDescription="@string/home_new_recipe"
+            app:tint="@color/surface" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:id="@+id/bottomPill"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="@dimen/pill_inset"
+        android:layout_marginEnd="@dimen/pill_inset"
+        android:layout_marginBottom="@dimen/pill_bottom"
+        android:background="@drawable/bg_pill"
+        android:elevation="4dp"
+        android:orientation="horizontal"
+        android:padding="6dp"
+        app:layout_constraintWidth_max="640dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent">
+
+        <LinearLayout android:id="@+id/navHome" style="@style/NavItem">
+            <ImageView style="@style/NavIcon" android:src="@drawable/ic_home" />
+            <TextView style="@style/NavLabel" android:text="@string/nav_home" />
+        </LinearLayout>
+
+        <LinearLayout android:id="@+id/navOnline" style="@style/NavItem">
+            <ImageView style="@style/NavIcon" android:src="@drawable/ic_search" />
+            <TextView style="@style/NavLabel" android:text="@string/nav_online" />
+        </LinearLayout>
+
+        <LinearLayout android:id="@+id/navShopping" style="@style/NavItem">
+            <ImageView style="@style/NavIcon" android:src="@drawable/ic_shopping" />
+            <TextView style="@style/NavLabel" android:text="@string/nav_shopping" />
+        </LinearLayout>
+
+        <LinearLayout android:id="@+id/navMenu" style="@style/NavItem">
+            <ImageView style="@style/NavIcon" android:src="@drawable/ic_menu" />
+            <TextView style="@style/NavLabel" android:text="@string/nav_menu" />
+        </LinearLayout>
+
+        <LinearLayout android:id="@+id/navAssistant" style="@style/NavItem">
+            <ImageView style="@style/NavIcon" android:src="@drawable/ic_assistant" />
+            <TextView style="@style/NavLabel" android:text="@string/nav_assistant" />
+        </LinearLayout>
+
+    </LinearLayout>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

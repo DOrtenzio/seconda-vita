@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item>
+        <shape android:shape="rectangle">
+            <solid android:color="@color/bg" />
+        </shape>
+    </item>
+    <item android:alpha="0.08">
+        <shape android:shape="rectangle">
+            <gradient
+                android:type="radial"
+                android:centerX="50%"
+                android:centerY="50%"
+                android:gradientRadius="720dp"
+                android:startColor="@android:color/transparent"
+                android:endColor="@color/ink" />
+        </shape>
+    </item>
+    <item android:alpha="0.45">
+        <bitmap
+            android:src="@drawable/paper_grain"
+            android:tileMode="repeat" />
+    </item>
+</layer-list>

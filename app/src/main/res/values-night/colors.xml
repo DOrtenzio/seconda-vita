@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="bg">#F2EFE6</color>
+    <color name="surface">#FAF8F1</color>
+    <color name="ink">#111111</color>
+    <color name="ink_2">#6B6558</color>
+    <color name="ink_3">#B8B09A</color>
+    <color name="border">#111111</color>
+    <color name="border_strong">#111111</color>
+    <color name="glass">#FAF8F1</color>
+    <color name="glass_dark">#D9D3C2</color>
+    <color name="hairline">#111111</color>
+    <color name="brand_accent">#111111</color>
+    <color name="paper_dark">#D9D3C2</color>
+    <color name="paper_darker">#B8B09A</color>
+</resources>
